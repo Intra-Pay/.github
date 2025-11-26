@@ -1,3 +1,4 @@
+```markdown
 ![Intra Pay](https://i.postimg.cc/bvV9P6nK/logo-intra-pay7-Copia.png)
 
 # Intra Pay – Seu gateway de pagamentos com visão de futuro
@@ -158,3 +159,4 @@ Feedback estruturado e contribuições que elevam a **clareza da comunicação, 
 
 Se você está construindo um produto, plataforma ou operação que depende de **pagamentos previsíveis, Pix forte e experiência simples para o cliente**, a Intra Pay foi desenhada exatamente para isso.
 
+```
